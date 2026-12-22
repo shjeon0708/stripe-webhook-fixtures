@@ -59,6 +59,8 @@ completion/expiry, payment cancellation, dispute closure, a 10× duplicate
 burst, a CI report generator, and idempotent-handler snippets
 (Flask/FastAPI/Express/SQL).
 
+**[Get the Stripe Webhook Idempotency Test Fixtures Pro pack on Gumroad ($25)](https://fwanyo.gumroad.com/l/avejtu)**
+
 ## Using it against your handler
 
 Your handler must verify signatures with the same secret the runner signs
